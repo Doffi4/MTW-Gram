@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.5-beta
+
+- Updated the Telegram Desktop base to 7.5.3 (Qt 6.12.1 and updated upstream libraries).
+- Tuned optional smooth mouse wheel scrolling speed and duration (`elastic_scroll.cpp`).
+
 ## 0.2.4-beta
 
 - Aligned the option cards in chat folder settings.

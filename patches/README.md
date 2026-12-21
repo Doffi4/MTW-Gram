@@ -1,6 +1,6 @@
 # Патчи поверх tdesktop
 
-База — Telegram Desktop 7.4.4 и его версия `lib_ui`. Коммиты указаны в `BASE`. Наложить на чистый клон `refs/tdesktop` (из корня репо):
+База — Telegram Desktop 7.5.3 и его версия `lib_ui`. Коммиты указаны в `BASE`. Наложить на чистый клон `refs/tdesktop` (из корня репо):
 
 ```
 git -C refs/tdesktop apply --binary ../../patches/tdesktop.patch

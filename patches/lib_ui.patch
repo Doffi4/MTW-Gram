@@ -4217,7 +4217,7 @@ HcmV?d00001
 
 diff --git a/fonts/Inter-LICENSE.txt b/fonts/Inter-LICENSE.txt
 new file mode 100644
-index 0000000000000000000000000000000000000000..9b2ca37b3ffc77391d8b2ebef4a974ef32bf46ea
+index 0000000..9b2ca37
 --- /dev/null
 +++ b/fonts/Inter-LICENSE.txt
 @@ -0,0 +1,92 @@
@@ -16750,7 +16750,7 @@ literal 0
 HcmV?d00001
 
 diff --git a/fonts/fonts.qrc b/fonts/fonts.qrc
-index 19baebbcd1166661c9d3d177cd5c84d35024b523..3ca9ee4ca644f19457dff68358cc2e4cee5fa4c5 100644
+index 19baebb..3ca9ee4 100644
 --- a/fonts/fonts.qrc
 +++ b/fonts/fonts.qrc
 @@ -1,5 +1,9 @@
@@ -16764,7 +16764,7 @@ index 19baebbcd1166661c9d3d177cd5c84d35024b523..3ca9ee4ca644f19457dff68358cc2e4c
      <file>OpenSans-Italic.ttf</file>
      <file>OpenSans-SemiBold.ttf</file>
 diff --git a/ui/colors.palette b/ui/colors.palette
-index e2ba0d69d05025caf097ee270c0f88608ee6e688..9b672417f72fbca203547feb805e971c3ede75dd 100644
+index a93498f..19869e7 100644
 --- a/ui/colors.palette
 +++ b/ui/colors.palette
 @@ -8,18 +8,18 @@
@@ -16899,7 +16899,7 @@ index e2ba0d69d05025caf097ee270c0f88608ee6e688..9b672417f72fbca203547feb805e971c
  
  // tray icon
  trayCounterBg: #f23c34; // tray icon counter background
-@@ -126,24 +126,24 @@ trayCounterBgMacInvert: #ffffff; // tray icon counter background when tray icon
+@@ -126,25 +126,25 @@ trayCounterBgMacInvert: #ffffff; // tray icon counter background when tray icon
  trayCounterFgMacInvert: #ffffff01; // tray icon counter text when tray icon is pressed or when dark theme of macOS is used (macOS only)
  
  // layers
@@ -16913,11 +16913,12 @@ index e2ba0d69d05025caf097ee270c0f88608ee6e688..9b672417f72fbca203547feb805e971c
 -boxBg: windowBg; // box background
 -boxTextFg: windowFg; // box text
 -boxTextFgGood: #4ab44a; // accepted box text (like when choosing username that is not occupied)
--boxTextFgError: #d84d4d; // rejecting box text (like when choosing username that is occupied)
--boxTitleFg: #404040; // box title text
 +boxBg: #ffffff; // box background
 +boxTextFg: #000000; // box text
 +boxTextFgGood: #63da6e; // accepted box text (like when choosing username that is not occupied)
+ secretChatFg: #4ab44a; // secret chat name in chats list and top bar, secret chat lock icon
+-boxTextFgError: #d84d4d; // rejecting box text (like when choosing username that is occupied)
+-boxTitleFg: #404040; // box title text
 +boxTextFgError: #ff3b30; // rejecting box text (like when choosing username that is occupied)
 +boxTitleFg: #000000; // box title text
  boxSearchBg: boxBg; // box search field background (like in contacts box)
@@ -16932,7 +16933,7 @@ index e2ba0d69d05025caf097ee270c0f88608ee6e688..9b672417f72fbca203547feb805e971c
  boxDividerFg: windowShadowFg; // gray divider shadow in boxes and layers
  
  paymentsTipActive: #01ad0f; // tip button text in payments checkout form
-@@ -180,60 +180,60 @@ introCoverPlaneTop: #ffffff; // intro plane part
+@@ -181,60 +181,60 @@ introCoverPlaneTop: #ffffff; // intro plane part
  dialogsMenuIconFg: menuIconFg; // main menu and passcode lock icon
  dialogsMenuIconFgOver: menuIconFgOver; // main menu and passcode lock icon with mouse over
  
@@ -17016,7 +17017,7 @@ index e2ba0d69d05025caf097ee270c0f88608ee6e688..9b672417f72fbca203547feb805e971c
  
  searchedBarBg: windowBgOver; // search results bar background (in chats list, contacts box..)
  searchedBarFg: windowSubTextFgOver; // search results bar text (in chats list, contacts box..)
-@@ -243,13 +243,13 @@ searchedTextCurrentMatchBg: #f5ab5c; // in-page search current result highlight
+@@ -244,13 +244,13 @@ searchedTextCurrentMatchBg: #f5ab5c; // in-page search current result highlight
  searchedTextCurrentMatchFg: #000000; // in-page search current result highlight text (Instant View, markdown editor)
  
  // history
@@ -17034,7 +17035,7 @@ index e2ba0d69d05025caf097ee270c0f88608ee6e688..9b672417f72fbca203547feb805e971c
  emojiSubIconFgActive: #666666 | windowBoldFg; // active emoji subcategory icon
  stickerPanDeleteBg: #000000ff; // delete X button background for custom sent stickers in stickers panel (legacy)
  stickerPanDeleteFg: windowFgActive; // delete X button icon for custom sent stickers in stickers panel (legacy)
-@@ -257,74 +257,74 @@ stickerPreviewBg: #ffffffb0; // sticker and GIF preview background (when you pre
+@@ -258,74 +258,74 @@ stickerPreviewBg: #ffffffb0; // sticker and GIF preview background (when you pre
  stickerPanPremium1: #5a99ff; // premium sticker pack icon gradient 1
  stickerPanPremium2: #45b9f3; // premium sticker pack icon gradient 2
  
@@ -17144,7 +17145,7 @@ index e2ba0d69d05025caf097ee270c0f88608ee6e688..9b672417f72fbca203547feb805e971c
  historyPeerSavedMessagesBg2: historyPeer4UserpicBg2; // the second saved messages userpic background
  
  settingsIconBg1: #f06964; // red settings icon background
-@@ -346,34 +346,34 @@ historyScrollBarBgOver: #517c41bc; // scroll bar current rectangle with mouse ov
+@@ -347,34 +347,34 @@ historyScrollBarBgOver: #517c41bc; // scroll bar current rectangle with mouse ov
  historyScrollBg: #517c414c; // scroll bar background (adjusted)
  historyScrollBgOver: #517c416b; // scroll bar background with mouse over the scroll bar (adjusted)
  
@@ -17202,7 +17203,7 @@ index e2ba0d69d05025caf097ee270c0f88608ee6e688..9b672417f72fbca203547feb805e971c
  msgInMonoFgSelected: msgInMonoFg; // inbox message monospace text in a selected text or message
  msgOutMonoFgSelected: msgOutMonoFg; // outbox message monospace text in a selected text or message
  msgDateImgFg: msgServiceFg; // media message time text (like time text in a sent photo)
-@@ -381,15 +381,15 @@ msgDateImgBg: #00000054; // media message time bubble background (like time bubb
+@@ -382,15 +382,15 @@ msgDateImgBg: #00000054; // media message time bubble background (like time bubb
  msgDateImgBgOver: #00000074; // media message download icon circle background with mouse over (like file with thumbnail download icon)
  msgDateImgBgSelected: #1c4a7187; // selected media message time bubble background
  
@@ -17226,7 +17227,7 @@ index e2ba0d69d05025caf097ee270c0f88608ee6e688..9b672417f72fbca203547feb805e971c
  
  msgFile1Bg: #72b1df; // blue shared links / files without image square thumbnail
  msgFile1BgDark: #5c9ece; // blue shared files without image download circle background
-@@ -408,12 +408,12 @@ msgFile4BgDark: #e6a561; // yellow shared files without image download circle ba
+@@ -409,12 +409,12 @@ msgFile4BgDark: #e6a561; // yellow shared files without image download circle ba
  msgFile4BgOver: #dc9c5a; // yellow shared files without image download circle background with mouse over
  msgFile4BgSelected: #b19d84; // yellow shared files without image download circle background if file is selected
  
@@ -17243,7 +17244,7 @@ index e2ba0d69d05025caf097ee270c0f88608ee6e688..9b672417f72fbca203547feb805e971c
  historyFileOutRadialFg: historyFileOutIconFg; // outbox file without thumbnail (like audio file) radial download animation line
  historyFileOutRadialFgSelected: historyFileOutIconFgSelected; // outbox selected file without thumbnail (like audio file) radial download animation line
  historyFileThumbIconFg: msgInBg; // file with thumbnail (or photo / video) download arrow icon
-@@ -423,14 +423,14 @@ historyFileThumbRadialFgSelected: historyFileThumbIconFgSelected; // selected fi
+@@ -424,14 +424,14 @@ historyFileThumbRadialFgSelected: historyFileThumbIconFgSelected; // selected fi
  
  historyVideoMessageProgressFg: historyFileThumbIconFg; // radial playback progress in round video messages
  
@@ -17266,7 +17267,7 @@ index e2ba0d69d05025caf097ee270c0f88608ee6e688..9b672417f72fbca203547feb805e971c
  
  msgBotKbOverBgAdd: #ffffff20; // this is painted over a bot inline keyboard button (which has msgServiceBg background) when mouse is over that button
  msgBotKbIconFg: msgServiceFg; // bot inline keyboard button icon in the top-right corner (like in @vote bot when a poll is ready to be shared)
-@@ -448,20 +448,20 @@ videoPlayIconFg: #ffffff; // other video play icon arrow (like when a link to a
+@@ -449,20 +449,20 @@ videoPlayIconFg: #ffffff; // other video play icon arrow (like when a link to a
  toastBg: #2c3033e5; // toast notification background (like when you click on your t.me link when editing your username)
  toastFg: #ffffff; // toast notification text (like when you click on your t.me link when editing your username)
  
@@ -17297,7 +17298,7 @@ index e2ba0d69d05025caf097ee270c0f88608ee6e688..9b672417f72fbca203547feb805e971c
  historyPinnedBg: historyComposeAreaBg; // pinned message area background
  historyReplyBg: historyComposeAreaBg; // reply / forward / edit message area background
  historyReplyIconFg: windowBgActive; // reply / forward / edit message left icon
-@@ -469,8 +469,8 @@ historyReplyCancelFg: cancelIconFg; // reply / forward / edit message cancel but
+@@ -470,8 +470,8 @@ historyReplyCancelFg: cancelIconFg; // reply / forward / edit message cancel but
  historyReplyCancelFgOver: cancelIconFgOver; // reply / forward / edit message cancel button with mouse over
  
  historyComposeButtonBg: historyComposeAreaBg; // unblock / join channel / mute channel button background
@@ -17308,7 +17309,7 @@ index e2ba0d69d05025caf097ee270c0f88608ee6e688..9b672417f72fbca203547feb805e971c
  
  mapPointDrop: #fd4444; // geo location marker background
  mapPointDot: #ffffff; // geo location marker point
-@@ -642,16 +642,16 @@ walletTopLabelFg: #999999; // wallet top updated label text
+@@ -643,16 +643,16 @@ walletTopLabelFg: #999999; // wallet top updated label text
  walletTopIconFg: walletTopLabelFg; // wallet top refresh and menu icons
  walletTopIconRipple: #ffffff12; // wallet top menu icon ripple effect
  
@@ -17335,7 +17336,7 @@ index e2ba0d69d05025caf097ee270c0f88608ee6e688..9b672417f72fbca203547feb805e971c
  sideBarBadgeFg: #ffffff; // filters side bar badge text
  
 diff --git a/ui/effects/animation_value.cpp b/ui/effects/animation_value.cpp
-index c83c4183c0bf8b78dde9e1e05618154717973248..21f7d3dfdeb6f7c7414e6456196b1d0028eee4e1 100644
+index c83c418..21f7d3d 100644
 --- a/ui/effects/animation_value.cpp
 +++ b/ui/effects/animation_value.cpp
 @@ -128,6 +128,59 @@ transition easeOutQuint = [](const float64 &delta, const float64 &dt) {
@@ -17399,7 +17400,7 @@ index c83c4183c0bf8b78dde9e1e05618154717973248..21f7d3dfdeb6f7c7414e6456196b1d00
  	return AnimationsDisabled.value();
  };
 diff --git a/ui/effects/animation_value.h b/ui/effects/animation_value.h
-index 593432e5e401e9699a6d1a1faa18df9e241ffcbf..ae0eefaef9b01d2b9a4a4e7af955baa02374cef6 100644
+index 593432e..ae0eefa 100644
 --- a/ui/effects/animation_value.h
 +++ b/ui/effects/animation_value.h
 @@ -42,6 +42,27 @@ extern transition easeOutCubic;
@@ -17431,7 +17432,7 @@ index 593432e5e401e9699a6d1a1faa18df9e241ffcbf..ae0eefaef9b01d2b9a4a4e7af955baa0
  	auto dt0 = (bump - sqrt(bump * (bump - 1.)));
  	auto k = (1 / (2 * dt0 - 1));
 diff --git a/ui/effects/panel_animation.cpp b/ui/effects/panel_animation.cpp
-index fd2a4d48e0f3fff0adaf4c217cb09ea8c6138e63..fcee08b62dbdf440231ccd86e71dc75f3084d034 100644
+index fd2a4d4..fcee08b 100644
 --- a/ui/effects/panel_animation.cpp
 +++ b/ui/effects/panel_animation.cpp
 @@ -311,10 +311,11 @@ void PanelAnimation::start() {
@@ -17468,10 +17469,10 @@ index fd2a4d48e0f3fff0adaf4c217cb09ea8c6138e63..fcee08b62dbdf440231ccd86e71dc75f
  	const auto widthProgress = (_startWidth < 0 || dt >= _widthDuration)
  		? 1.
 diff --git a/ui/layers/box_content.cpp b/ui/layers/box_content.cpp
-index b255ca039aea5de1b277f63a555d8abe4df944bc..14da6b83f335ce6020bfef212e09d9593bf32ee1 100644
+index 3d85544..bb840e3 100644
 --- a/ui/layers/box_content.cpp
 +++ b/ui/layers/box_content.cpp
-@@ -142,10 +142,18 @@ QPointer<RoundButton> BoxContent::addButton(
+@@ -143,10 +143,18 @@ QPointer<RoundButton> BoxContent::addButton(
  		rpl::producer<QString> text,
  		Fn<void()> clickCallback,
  		const style::RoundButton &st) {
@@ -17492,7 +17493,7 @@ index b255ca039aea5de1b277f63a555d8abe4df944bc..14da6b83f335ce6020bfef212e09d959
  	result->setClickedCallback(std::move(clickCallback));
  	getDelegate()->addButton(std::move(button));
 diff --git a/ui/layers/box_content.h b/ui/layers/box_content.h
-index d2606785c3267bf7020725143ee00eebdae3f1c7..fec300677f0d361e34fdfdfb3ff1cc2d6d063fb2 100644
+index d260678..fec3006 100644
 --- a/ui/layers/box_content.h
 +++ b/ui/layers/box_content.h
 @@ -161,6 +161,7 @@ public:
@@ -17512,7 +17513,7 @@ index d2606785c3267bf7020725143ee00eebdae3f1c7..fec300677f0d361e34fdfdfb3ff1cc2d
  	int _innerBottomSkip = 0;
  	object_ptr<ScrollArea> _scroll = { nullptr };
 diff --git a/ui/layers/layer_widget.cpp b/ui/layers/layer_widget.cpp
-index f8b1aa6a3d190faa1c8eabba0c49a295b15f05f8..72521dd1973c0910d7b193341f6c6a32f6641083 100644
+index 851ef86..c32a3ff 100644
 --- a/ui/layers/layer_widget.cpp
 +++ b/ui/layers/layer_widget.cpp
 @@ -22,6 +22,16 @@
@@ -17589,7 +17590,7 @@ index f8b1aa6a3d190faa1c8eabba0c49a295b15f05f8..72521dd1973c0910d7b193341f6c6a32
  		return;
  	}
 diff --git a/ui/layers/layers.style b/ui/layers/layers.style
-index ebb7796ec33c8aca7e119069318d2998d4dfefa4..31edfc762a8e6eda3b096231c64c13a15806e864 100644
+index 433128b..8f2b1e6 100644
 --- a/ui/layers/layers.style
 +++ b/ui/layers/layers.style
 @@ -35,18 +35,31 @@ Box {
@@ -17628,7 +17629,7 @@ index ebb7796ec33c8aca7e119069318d2998d4dfefa4..31edfc762a8e6eda3b096231c64c13a1
  
  boxLabelStyle: TextStyle(boxTextStyle) {
  	lineHeight: 22px;
-@@ -122,8 +135,8 @@ boxLittleSkip: 10px;
+@@ -126,8 +139,8 @@ boxLittleSkip: 10px;
  boxMediumSkip: 20px;
  
  defaultBox: Box {
@@ -17639,7 +17640,7 @@ index ebb7796ec33c8aca7e119069318d2998d4dfefa4..31edfc762a8e6eda3b096231c64c13a1
  	button: defaultBoxButton;
  	margin: margins(0px, 10px, 0px, 10px);
  	bg: boxBg;
-@@ -145,14 +158,15 @@ boxLoadingAnimation: InfiniteRadialAnimation(defaultInfiniteRadialAnimation) {
+@@ -149,14 +162,15 @@ boxLoadingAnimation: InfiniteRadialAnimation(defaultInfiniteRadialAnimation) {
  }
  boxLoadingSize: 20px;
  
@@ -17659,7 +17660,7 @@ index ebb7796ec33c8aca7e119069318d2998d4dfefa4..31edfc762a8e6eda3b096231c64c13a1
  separatePanelBorderCacheSize: 60px;
  separatePanelTitleHeight: 62px;
 diff --git a/ui/style/style_core.cpp b/ui/style/style_core.cpp
-index e589944b7e4d458969efb27d17c4fe5b40b51fb3..5c937c7b598ade36d11818c5085d7b0c38eed7b1 100644
+index e589944..5c937c7 100644
 --- a/ui/style/style_core.cpp
 +++ b/ui/style/style_core.cpp
 @@ -61,7 +61,7 @@ void StopShortAnimation() {
@@ -17672,10 +17673,10 @@ index e589944b7e4d458969efb27d17c4fe5b40b51fb3..5c937c7b598ade36d11818c5085d7b0c
  }
  
 diff --git a/ui/style/style_core_font.cpp b/ui/style/style_core_font.cpp
-index e179ece9410b513683419782f15791a36ab0c1bb..0652ba5d54df5ceab82af1fe9e3de8589cbd7602 100644
+index 747532c..b2de68e 100644
 --- a/ui/style/style_core_font.cpp
 +++ b/ui/style/style_core_font.cpp
-@@ -318,7 +318,7 @@ struct Metrics {
+@@ -338,7 +338,7 @@ struct Metrics {
  	} else if (overriden) {
  		font.setFamily(family);
  	} else {
@@ -17684,7 +17685,7 @@ index e179ece9410b513683419782f15791a36ab0c1bb..0652ba5d54df5ceab82af1fe9e3de858
  	}
  	font.setPixelSize(size);
  
-@@ -333,7 +333,7 @@ struct Metrics {
+@@ -353,7 +353,7 @@ struct Metrics {
  	}
  	if (!monospace) {
  		font.setWeight((flags & FontFlag::Bold)
@@ -17693,7 +17694,7 @@ index e179ece9410b513683419782f15791a36ab0c1bb..0652ba5d54df5ceab82af1fe9e3de858
  			: QFont::Normal);
  		if (font.bold()) {
  			const auto style = QFontInfo(font).styleName();
-@@ -372,7 +372,7 @@ void StartFonts() {
+@@ -392,7 +392,7 @@ void StartFonts() {
  
  	style_InitFontsResource();
  
@@ -17703,7 +17704,7 @@ index e179ece9410b513683419782f15791a36ab0c1bb..0652ba5d54df5ceab82af1fe9e3de858
  	for (const auto &file : QDir(u":/gui/fonts/"_q).entryInfoList()) {
  		LoadCustomFont(Ui::Text::FontPath(file.canonicalFilePath()));
 diff --git a/ui/widgets/buttons.cpp b/ui/widgets/buttons.cpp
-index a9f44e91c66fa545f523e54e97bebdb455346168..381b259e40717517a3c549e0f24c8033014b0c14 100644
+index efd3151..2e995f3 100644
 --- a/ui/widgets/buttons.cpp
 +++ b/ui/widgets/buttons.cpp
 @@ -16,8 +16,10 @@
@@ -17733,10 +17734,10 @@ index a9f44e91c66fa545f523e54e97bebdb455346168..381b259e40717517a3c549e0f24c8033
  
  	const auto outerw = width();
  	paintText(p, paintOver, outerw);
-@@ -1006,7 +1015,58 @@ void SettingsButton::paintEvent(QPaintEvent *e) {
- }
- 
- void SettingsButton::paintBg(Painter &p, const QRect &rect, bool over) const {
+@@ -1009,7 +1018,58 @@ void SettingsButton::paintBg(
+ 		QPainter &p,
+ 		const QRect &rect,
+ 		bool over) const {
 -	p.fillRect(rect, over ? _st.textBgOver : _st.textBg);
 +	if (!_st.cardSkip) {
 +		p.fillRect(rect, over ? _st.textBgOver : _st.textBg);
@@ -17792,9 +17793,9 @@ index a9f44e91c66fa545f523e54e97bebdb455346168..381b259e40717517a3c549e0f24c8033
 +	return false;
  }
  
- void SettingsButton::paintText(Painter &p, bool over, int outerw) const {
+ void SettingsButton::paintText(QPainter &p, bool over, int outerw) const {
 diff --git a/ui/widgets/buttons.h b/ui/widgets/buttons.h
-index ce40933cd7234f04b11c8a78ac597291911c7172..6ceb0d8389469fc1b210143cd3ad3455a9df29ac 100644
+index 1b65178..98bf209 100644
 --- a/ui/widgets/buttons.h
 +++ b/ui/widgets/buttons.h
 @@ -358,6 +358,8 @@ protected:
@@ -17807,7 +17808,7 @@ index ce40933cd7234f04b11c8a78ac597291911c7172..6ceb0d8389469fc1b210143cd3ad3455
  	[[nodiscard]] int textAvailableWidth(int outerw) const;
  
 diff --git a/ui/widgets/checkbox.cpp b/ui/widgets/checkbox.cpp
-index df0dc58fa6525aa733a9ee6978ec7ac7d44596f9..4245b31f2bf9b8cf899c880be3b4fbaf48eefdd4 100644
+index 6055f02..7cae40d 100644
 --- a/ui/widgets/checkbox.cpp
 +++ b/ui/widgets/checkbox.cpp
 @@ -89,6 +89,49 @@ void ToggleView::paint(QPainter &p, int left, int top, int outerWidth) {
@@ -17877,7 +17878,7 @@ index df0dc58fa6525aa733a9ee6978ec7ac7d44596f9..4245b31f2bf9b8cf899c880be3b4fbaf
  			? (width() - size.width()) / 2
 @@ -695,6 +746,38 @@ void Checkbox::updateNaturalWidth() {
  void Checkbox::paintEvent(QPaintEvent *e) {
- 	Painter p(this);
+ 	auto p = QPainter(this);
  
 +	if (_st.cardRadius) {
 +		const auto hasCard = [&](int y) {
@@ -17914,7 +17915,7 @@ index df0dc58fa6525aa733a9ee6978ec7ac7d44596f9..4245b31f2bf9b8cf899c880be3b4fbaf
  	auto check = checkRect();
  	auto active = _check->currentAnimationValue();
  	if (isDisabled()) {
-@@ -715,6 +798,17 @@ void Checkbox::paintEvent(QPaintEvent *e) {
+@@ -720,6 +803,17 @@ void Checkbox::paintEvent(QPaintEvent *e) {
  	if (realCheckRect.contains(e->rect()) || _text.isEmpty()) {
  		return;
  	}
@@ -17932,7 +17933,7 @@ index df0dc58fa6525aa733a9ee6978ec7ac7d44596f9..4245b31f2bf9b8cf899c880be3b4fbaf
  
  	const auto alignLeft = (_checkAlignment & Qt::AlignLeft);
  	const auto alignRight = (_checkAlignment & Qt::AlignRight);
-@@ -904,6 +998,10 @@ void Checkbox::handlePress() {
+@@ -909,6 +1003,10 @@ void Checkbox::handlePress() {
  
  int Checkbox::resizeGetHeight(int newWidth) {
  	const auto result = _check->getSize().height();
@@ -17944,10 +17945,10 @@ index df0dc58fa6525aa733a9ee6978ec7ac7d44596f9..4245b31f2bf9b8cf899c880be3b4fbaf
  	if (!centered && _allowTextLines == 1) {
  		return result;
 diff --git a/ui/widgets/checkbox.h b/ui/widgets/checkbox.h
-index d3516297f4e9c7ada746344722f5440a5298f1c9..62fb1aa796e315bb226fb56bf357cdf0e22c8c68 100644
+index 1ffaff4..02631c5 100644
 --- a/ui/widgets/checkbox.h
 +++ b/ui/widgets/checkbox.h
-@@ -239,7 +239,7 @@ public:
+@@ -238,7 +238,7 @@ public:
  	void finishAnimating();
  
  	[[nodiscard]] QMargins getMargins() const override {
@@ -17957,7 +17958,7 @@ index d3516297f4e9c7ada746344722f5440a5298f1c9..62fb1aa796e315bb226fb56bf357cdf0
  
  	void updateCheck() {
 diff --git a/ui/widgets/elastic_scroll.cpp b/ui/widgets/elastic_scroll.cpp
-index f72ffc506905e9e4964bb46f68a3e6f15f0e4350..c68b9022f7ce61c84baa4b1aa76ea82f2772b023 100644
+index f72ffc5..695844a 100644
 --- a/ui/widgets/elastic_scroll.cpp
 +++ b/ui/widgets/elastic_scroll.cpp
 @@ -385,6 +385,7 @@ ElasticScroll::ElasticScroll(
@@ -17997,7 +17998,7 @@ index f72ffc506905e9e4964bb46f68a3e6f15f0e4350..c68b9022f7ce61c84baa4b1aa76ea82f
 +					&& !base::OppositeSigns(pending, delta))
 +					? _smoothWheelTarget
 +					: from;
-+				_smoothWheelTarget = willScrollTo(start + delta);
++				_smoothWheelTarget = willScrollTo(start + 2 * delta);
 +				_smoothWheelAnimation.stop();
 +				if (from != _smoothWheelTarget) {
 +					_smoothWheelAnimation.start([=](float64 position) {
@@ -18007,7 +18008,7 @@ index f72ffc506905e9e4964bb46f68a3e6f15f0e4350..c68b9022f7ce61c84baa4b1aa76ea82f
 +						}
 +						_lastScroll = crl::now();
 +						tryScrollTo(int(base::SafeRound(position)));
-+					}, from, _smoothWheelTarget, 150, anim::macEaseOut);
++					}, from, _smoothWheelTarget, 95, anim::macEaseOut);
 +				}
 +			} else {
 +				tryScrollTo(_state.visibleFrom + delta);
@@ -18064,7 +18065,7 @@ index f72ffc506905e9e4964bb46f68a3e6f15f0e4350..c68b9022f7ce61c84baa4b1aa76ea82f
  }
  
 diff --git a/ui/widgets/elastic_scroll.h b/ui/widgets/elastic_scroll.h
-index f0ba4d9a200b6bfcbbfedcffadf04fa192d97c41..eb3920a181e00fbbb3edf455a97feaa75f51fa68 100644
+index f0ba4d9..eb3920a 100644
 --- a/ui/widgets/elastic_scroll.h
 +++ b/ui/widgets/elastic_scroll.h
 @@ -170,6 +170,9 @@ public:
@@ -18088,10 +18089,10 @@ index f0ba4d9a200b6bfcbbfedcffadf04fa192d97c41..eb3920a181e00fbbb3edf455a97feaa7
  	rpl::variable<Movement> _movement;
  
 diff --git a/ui/widgets/fields/input_field.cpp b/ui/widgets/fields/input_field.cpp
-index cf7b90d43d9250525c62572a13742b64efb770e7..f9fd8d3bad8623e59144ea9106b7a8017e6dd0c5 100644
+index 1365603..df7f3b6 100644
 --- a/ui/widgets/fields/input_field.cpp
 +++ b/ui/widgets/fields/input_field.cpp
-@@ -2915,6 +2915,24 @@ bool InputField::heightAutoupdated() {
+@@ -2916,6 +2916,24 @@ bool InputField::heightAutoupdated() {
  		+ _additionalMargins.top()
  		+ _additionalMargins.bottom();
  	const auto newHeight = std::clamp(contentHeight, _minHeight, _maxHeight);
@@ -18116,7 +18117,7 @@ index cf7b90d43d9250525c62572a13742b64efb770e7..f9fd8d3bad8623e59144ea9106b7a801
  	if (height() != newHeight) {
  		resize(width(), newHeight);
  		return true;
-@@ -2922,6 +2940,10 @@ bool InputField::heightAutoupdated() {
+@@ -2923,6 +2941,10 @@ bool InputField::heightAutoupdated() {
  	return false;
  }
  
@@ -18128,7 +18129,7 @@ index cf7b90d43d9250525c62572a13742b64efb770e7..f9fd8d3bad8623e59144ea9106b7a801
  	if (heightAutoupdated()) {
  		_heightChanges.fire({});
 diff --git a/ui/widgets/fields/input_field.h b/ui/widgets/fields/input_field.h
-index e2b6ac0b4697076e6c70f2d5e9320fc9c6001b28..d1a742f77d8afdf0061115a18bd2d0870ac3a8a3 100644
+index 180fb3b..61a1be6 100644
 --- a/ui/widgets/fields/input_field.h
 +++ b/ui/widgets/fields/input_field.h
 @@ -220,6 +220,8 @@ public:
@@ -18140,7 +18141,7 @@ index e2b6ac0b4697076e6c70f2d5e9320fc9c6001b28..d1a742f77d8afdf0061115a18bd2d087
  	void setMode(Mode mode);
  
  	[[nodiscard]] const TextWithTags &getTextWithTags() const {
-@@ -691,6 +693,9 @@ private:
+@@ -704,6 +706,9 @@ private:
  	bool _performingUndoRedo = false;
  	bool _insertedTagsDelayClear = false;
  	bool _inHeightCheck = false;
@@ -18151,7 +18152,7 @@ index e2b6ac0b4697076e6c70f2d5e9320fc9c6001b28..d1a742f77d8afdf0061115a18bd2d087
  	bool _customUpDown = false;
  
 diff --git a/ui/widgets/inner_dropdown.cpp b/ui/widgets/inner_dropdown.cpp
-index 447664205d733b3e4ace767ccf3dbe41e6c401c2..02ff8b31f51710498c0f118d63911a95339f5b61 100644
+index 4476642..02ff8b3 100644
 --- a/ui/widgets/inner_dropdown.cpp
 +++ b/ui/widgets/inner_dropdown.cpp
 @@ -19,7 +19,7 @@ InnerDropdown::InnerDropdown(
@@ -18185,10 +18186,10 @@ index 447664205d733b3e4ace767ccf3dbe41e6c401c2..02ff8b31f51710498c0f118d63911a95
  	}
  	hideChildren();
 diff --git a/ui/widgets/menu/menu_action.cpp b/ui/widgets/menu/menu_action.cpp
-index 4c16b6721e10b4afc268686ee1cd197076816a66..068c37c12d16be7cf5593a4a32582a22c90928f2 100644
+index be4f859..9cdf1a6 100644
 --- a/ui/widgets/menu/menu_action.cpp
 +++ b/ui/widgets/menu/menu_action.cpp
-@@ -96,12 +96,18 @@ void Action::paintEvent(QPaintEvent *e) {
+@@ -110,12 +110,18 @@ void Action::paintEvent(QPaintEvent *e) {
  }
  
  void Action::paintBackground(QPainter &p, bool selected) {
@@ -18211,8 +18212,8 @@ index 4c16b6721e10b4afc268686ee1cd197076816a66..068c37c12d16be7cf5593a4a32582a22
 +		{ _st.itemBgSkip, 0, _st.itemBgSkip, 0 });
  }
  
- void Action::paintText(Painter &p) {
-@@ -118,7 +124,15 @@ void Action::paint(Painter &p) {
+ void Action::paintText(QPainter &p) {
+@@ -132,7 +138,15 @@ void Action::paint(QPainter &p) {
  	const auto selected = isSelected();
  	paintBackground(p, selected);
  	if (enabled) {
@@ -18229,19 +18230,19 @@ index 4c16b6721e10b4afc268686ee1cd197076816a66..068c37c12d16be7cf5593a4a32582a22
  	if (const auto icon = (selected ? _iconOver : _icon)) {
  		icon->paint(p, _st.itemIconPosition, width());
 diff --git a/ui/widgets/menu/menu_action.h b/ui/widgets/menu/menu_action.h
-index 2a2e6890f5a87cbbcef37057beea29116794fb12..b051a05a7cd12de2f537a605901a3f3db7200ca2 100644
+index 40cf57b..218171e 100644
 --- a/ui/widgets/menu/menu_action.h
 +++ b/ui/widgets/menu/menu_action.h
-@@ -57,6 +57,7 @@ protected:
+@@ -59,6 +59,7 @@ protected:
  	int contentHeight() const override;
  
  	void paintBackground(QPainter &p, bool selected);
 +	[[nodiscard]] QRect plateRect() const;
- 	void paintText(Painter &p);
+ 	void paintText(QPainter &p);
  
  private:
 diff --git a/ui/widgets/widgets.style b/ui/widgets/widgets.style
-index 8b8df7d77594ea6f813f4e040767344c899b8aae..ba7a19f9755a5e1887a4a5ca331bde79c101ac72 100644
+index 078cd86..5404504 100644
 --- a/ui/widgets/widgets.style
 +++ b/ui/widgets/widgets.style
 @@ -130,6 +130,8 @@ Toggle {
@@ -18271,7 +18272,7 @@ index 8b8df7d77594ea6f813f4e040767344c899b8aae..ba7a19f9755a5e1887a4a5ca331bde79
  }
  
  PopupMenu {
-@@ -494,6 +500,7 @@ MultiSelect {
+@@ -495,6 +501,7 @@ MultiSelect {
  }
  
  InnerDropdown {
@@ -18279,7 +18280,7 @@ index 8b8df7d77594ea6f813f4e040767344c899b8aae..ba7a19f9755a5e1887a4a5ca331bde79
  	padding: margins;
  	shadow: Shadow;
  	animation: PanelAnimation;
-@@ -557,6 +564,9 @@ SettingsButton {
+@@ -558,6 +565,9 @@ SettingsButton {
  	toggleSkip: pixels;
  
  	ripple: RippleAnimation;
@@ -18289,7 +18290,7 @@ index 8b8df7d77594ea6f813f4e040767344c899b8aae..ba7a19f9755a5e1887a4a5ca331bde79
  }
  
  SettingsCountButton {
-@@ -874,6 +884,8 @@ defaultToggle: Toggle {
+@@ -875,6 +885,8 @@ defaultToggle: Toggle {
  	vshift: 0px;
  	stroke: 0px;
  	rippleAreaPadding: 8px;
@@ -18298,7 +18299,7 @@ index 8b8df7d77594ea6f813f4e040767344c899b8aae..ba7a19f9755a5e1887a4a5ca331bde79
  }
  defaultCheckbox: Checkbox {
  	textFg: windowFg;
-@@ -929,12 +941,12 @@ roundShadowRadius8px: Shadow {
+@@ -930,12 +942,12 @@ roundShadowRadius8px: Shadow {
  }
  
  defaultPanelAnimation: PanelAnimation {
@@ -18316,7 +18317,7 @@ index 8b8df7d77594ea6f813f4e040767344c899b8aae..ba7a19f9755a5e1887a4a5ca331bde79
  	startFadeTop: 0.;
  	fadeHeight: 0.2;
  	fadeOpacity: 1.0;
-@@ -966,7 +978,7 @@ defaultMenu: Menu {
+@@ -967,7 +979,7 @@ defaultMenu: Menu {
  	itemFgShortcutOver: windowSubTextFgOver;
  	itemFgShortcutDisabled: menuFgDisabled;
  	itemIconPosition: point(0px, 0px);
@@ -18325,7 +18326,7 @@ index 8b8df7d77594ea6f813f4e040767344c899b8aae..ba7a19f9755a5e1887a4a5ca331bde79
  	itemRightSkip: 6px;
  	itemStyle: defaultTextStyle;
  	itemToggle: defaultMenuToggle;
-@@ -981,6 +993,9 @@ defaultMenu: Menu {
+@@ -982,6 +994,9 @@ defaultMenu: Menu {
  	widthMax: 300px;
  
  	ripple: defaultRippleAnimation;
@@ -18335,7 +18336,7 @@ index 8b8df7d77594ea6f813f4e040767344c899b8aae..ba7a19f9755a5e1887a4a5ca331bde79
  }
  defaultPopupMenu: PopupMenu {
  	shadow: defaultBoxShadow;
-@@ -992,9 +1007,9 @@ defaultPopupMenu: PopupMenu {
+@@ -993,9 +1008,9 @@ defaultPopupMenu: PopupMenu {
  
  	menu: defaultMenu;
  
@@ -18348,7 +18349,7 @@ index 8b8df7d77594ea6f813f4e040767344c899b8aae..ba7a19f9755a5e1887a4a5ca331bde79
  }
  
  defaultPillTabs: PillTabs {
-@@ -1254,6 +1269,7 @@ defaultPeerListCheckbox: RoundImageCheckbox {
+@@ -1255,6 +1270,7 @@ defaultPeerListCheckbox: RoundImageCheckbox {
  
  innerDropdownRadius: 8px;
  defaultInnerDropdown: InnerDropdown {
@@ -18356,7 +18357,7 @@ index 8b8df7d77594ea6f813f4e040767344c899b8aae..ba7a19f9755a5e1887a4a5ca331bde79
  	padding: margins(10px, 10px, 10px, 10px);
  	shadow: roundShadowRadius8px;
  	animation: PanelAnimation(defaultPanelAnimation) {
-@@ -1497,10 +1513,18 @@ backButton: IconButton(defaultIconButton) {
+@@ -1498,10 +1514,18 @@ backButton: IconButton(defaultIconButton) {
  }
  
  defaultSettingsToggle: Toggle(defaultToggle) {
@@ -18377,7 +18378,7 @@ index 8b8df7d77594ea6f813f4e040767344c899b8aae..ba7a19f9755a5e1887a4a5ca331bde79
  }
  defaultSettingsRightLabel: FlatLabel(defaultFlatLabel) {
  	textFg: windowActiveTextFg;
-@@ -1524,6 +1548,9 @@ defaultSettingsButton: SettingsButton {
+@@ -1525,6 +1549,9 @@ defaultSettingsButton: SettingsButton {
  	toggleSkip: 22px;
  
  	ripple: defaultRippleAnimation;
@@ -18387,7 +18388,7 @@ index 8b8df7d77594ea6f813f4e040767344c899b8aae..ba7a19f9755a5e1887a4a5ca331bde79
  }
  
  defaultSideBarButton: SideBarButton {
-@@ -1693,8 +1720,8 @@ menuIconAttentionColor: attentionButtonFg;
+@@ -1694,8 +1721,8 @@ menuIconAttentionColor: attentionButtonFg;
  menuIconSubmenuArrow: defaultMenuArrow;
  
  menuWithIcons: Menu(defaultMenu) {
@@ -18398,7 +18399,7 @@ index 8b8df7d77594ea6f813f4e040767344c899b8aae..ba7a19f9755a5e1887a4a5ca331bde79
  
  	arrow: menuIconSubmenuArrow;
  }
-@@ -1707,7 +1734,7 @@ menuAttention: Menu(defaultMenu) {
+@@ -1708,7 +1735,7 @@ menuAttention: Menu(defaultMenu) {
  	itemFgOver: attentionButtonFgOver;
  }
  popupMenuWithIcons: PopupMenu(defaultPopupMenu) {
